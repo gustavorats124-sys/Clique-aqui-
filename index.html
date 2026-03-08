@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Mulher mais incrível desse mundo❤️</title>
+
+<style>
+
+body{
+background: linear-gradient(180deg,#000,#1a1a1a);
+font-family: Arial, Helvetica, sans-serif;
+text-align:center;
+color:white;
+margin:0;
+padding:0;
+overflow-x:hidden;
+}
+
+.container{
+padding:40px;
+max-width:700px;
+margin:auto;
+padding-bottom:800px; /* AUMENTEI A ROLAGEM AQUI */
+}
+
+h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+img{
+width:300px;
+border-radius:20px;
+border:3px solid white;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+margin:30px 0;
+}
+
+.texto{
+background:#111;
+padding:30px;
+border-radius:15px;
+margin-bottom:30px;
+line-height:1.8;
+font-size:22px;
+border:1px solid #333;
+}
+
+.frase{
+font-size:26px;
+font-weight:bold;
+margin-top:20px;
+}
+
+button{
+margin-top:10px;
+padding:16px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:white;
+color:black;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+footer{
+margin-top:60px;
+font-size:24px;
+}
+
+/* corações */
+
+.heart{
+position:fixed;
+top:-10px;
+font-size:24px;
+color:red;
+animation:cair 7s linear infinite;
+}
+
+@keyframes cair{
+0%{transform:translateY(-10px);}
+100%{transform:translateY(110vh);}
+}
+
+/* mensagem final */
+
+.final{
+margin-top:120px;
+font-size:55px;
+color:red;
+font-weight:bold;
+opacity:0;
+transform:scale(0.8);
+transition:1.5s;
+}
+
+.final.mostrar{
+opacity:1;
+transform:scale(1);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Para Mulher mais incrível desse mundo❤️</h1>
+
+<img src="./foto.jpg">
+
+<div class="texto">
+<p>Esse pequeno site é apenas uma forma simples de tentar mostrar o quanto você é importante para mim, Mirella.</p>
+<p>Talvez palavras nunca sejam suficientes para explicar tudo que eu sinto, mas mesmo assim eu quis escrever um pouco do que passa no meu coração quando penso em você.</p>
+</div>
+
+<div class="texto">
+<p>Você é uma mulher incrível, alguém que tem um jeito único de tornar tudo mais bonito.</p>
+<p>Seu sorriso, seu jeito e até nossas brincadeiras fazem os dias ficarem muito mais especiais.</p>
+</div>
+
+<div class="texto">
+<p>Eu gosto das nossas conversas, das nossas risadas e até das vezes que você me faz passar um pouquinho de raiva…</p>
+<p>Mas no final tudo vira motivo para rir depois.</p>
+</div>
+
+<div class="texto">
+<p>Com você eu quero viver muitos momentos ainda.</p>
+<p>Quero colecionar histórias, lembranças e experiências que façam nossa história valer a pena.</p>
+</div>
+
+<div class="texto">
+<p>E olha… só tem uma regra importante nessa história:</p>
+<p><b>não quero ver você de papinho com outro não viu 🙄❤️</b></p>
+</div>
+
+<div class="texto">
+<p>Hoje eu só quero te lembrar de uma coisa:</p>
+<p>Você é incrível.</p>
+<p>Você é especial.</p>
+<p>E merece todo amor desse mundo.</p>
+<p>Feliz Dia da Mulher, minha princesa.</p>
+<p>Eu amo você ❤️</p>
+</div>
+
+<div class="frase">
+Dedico essa música para você 🫶🏻
+</div>
+
+<button onclick="abrirMusica()">Clique aqui ❤️</button>
+
+<footer>
+Ass: Paulo Gustavo 🫶🏻
+</footer>
+
+<div class="final" id="final">
+Feliz dia da mulher meu amorr ❤️
+</div>
+
+</div>
+
+<script>
+
+function abrirMusica(){
+window.open("https://youtu.be/KT23u3yAo_Y?si=pQ-Ccq2vOkgc0J9J");
+}
+
+function criarCoracao(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+}
+
+setInterval(criarCoracao,400);
+
+window.addEventListener("scroll", function(){
+
+const final=document.getElementById("final");
+
+const posicao=final.getBoundingClientRect().top;
+
+const tela=window.innerHeight;
+
+if(posicao < tela){
+final.classList.add("mostrar");
+}
+
+});
+
+</script>
+
+</body>
+</html>
